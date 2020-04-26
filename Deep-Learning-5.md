@@ -1,3 +1,4 @@
+Deep Learning 5# 
 1. Save the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”).
 
 ![](https://github.com/sahithyagadde/Python/blob/master/DL5/Screenshots/Screen%20Shot%202020-04-25%20at%207.08.24%20PM.png)
