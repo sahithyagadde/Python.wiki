@@ -108,7 +108,7 @@ The two models’ accuracy.Above is using CNN.
 
 Finally, this problem discusses Auto encoders, how they are implemented, and what benefits could be driven from them. A little bit on auto encoders is that they are one type of artificial intelligence networks that learns a pattern or representation of data and tries to encode the input to clear schemes of noises to be fed directly to the model afterward with the same size or shape of this type of input.
 
-![](https://github.com/sahithyagadde/Python/blob/master/lab2/Screenshots/image031.png)
+![](https://github.com/sahithyagadde/Python/blob/master/lab2/Screenshots/image038.png)
 
 The previous is one of the examples that auto encoders capable of performing. As you can see in this image, the first row represents stock input that is fed to the network and the second row shows their result after the encoding process.It is worth mentioning that these patterns have been taught by the layers in the model to clear the noises from these images. One good example would be the shirt in the second row and how the noises on that shit were removed by using the auto encoding layers.
 
